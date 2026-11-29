@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * CaptchaLa — Magento 2 / Adobe Commerce CAPTCHA module.
+ *
+ * Inserts the CaptchaLa widget into the contact-us form.
+ *
+ * @copyright Copyright (c) CaptchaLa <supply@captcha.la>
+ * @license   https://opensource.org/licenses/OSL-3.0  Open Software License (OSL 3.0)
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceContainer name="form.additional.info">
+            <block class="CaptchaLa\Captcha\Block\Captcha"
+                   name="captchala.widget.contact"
+                   template="CaptchaLa_Captcha::captchala.phtml"
+                   after="-">
+                <arguments>
+                    <argument name="action" xsi:type="string">contact_form</argument>
+                    <argument name="protect_field" xsi:type="string">protect_contact</argument>
+                </arguments>
+            </block>
+        </referenceContainer>
+    </body>
+</page>

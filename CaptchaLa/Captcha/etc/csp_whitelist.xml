@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+/**
+ * CaptchaLa — Magento 2 / Adobe Commerce CAPTCHA module.
+ *
+ * Allows the CaptchaLa widget hosts (*.captcha.la, *.captchala.com,
+ * *.captcha-cdn.net) in Magento's Content Security Policy.
+ *
+ * @copyright Copyright (c) CaptchaLa <supply@captcha.la>
+ * @license   https://opensource.org/licenses/OSL-3.0  Open Software License (OSL 3.0)
+ */
+-->
+<csp_whitelist xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Csp:etc/csp_whitelist.xsd">
+    <policies>
+        <policy id="script-src">
+            <values>
+                <value id="captchala_script_src_0" type="host">*.captcha.la</value>
+                <value id="captchala_script_src_1" type="host">*.captchala.com</value>
+                <value id="captchala_script_src_2" type="host">*.captcha-cdn.net</value>
+            </values>
+        </policy>
+        <policy id="style-src">
+            <values>
+                <value id="captchala_style_src_0" type="host">*.captcha.la</value>
+                <value id="captchala_style_src_1" type="host">*.captchala.com</value>
+                <value id="captchala_style_src_2" type="host">*.captcha-cdn.net</value>
+            </values>
+        </policy>
+        <policy id="img-src">
+            <values>
+                <value id="captchala_img_src_0" type="host">*.captcha.la</value>
+                <value id="captchala_img_src_1" type="host">*.captchala.com</value>
+                <value id="captchala_img_src_2" type="host">*.captcha-cdn.net</value>
+            </values>
+        </policy>
+        <policy id="connect-src">
+            <values>
+                <value id="captchala_connect_src_0" type="host">*.captcha.la</value>
+                <value id="captchala_connect_src_1" type="host">*.captchala.com</value>
+                <value id="captchala_connect_src_2" type="host">*.captcha-cdn.net</value>
+            </values>
+        </policy>
+        <policy id="frame-src">
+            <values>
+                <value id="captchala_frame_src_0" type="host">*.captcha.la</value>
+                <value id="captchala_frame_src_1" type="host">*.captchala.com</value>
+                <value id="captchala_frame_src_2" type="host">*.captcha-cdn.net</value>
+            </values>
+        </policy>
+        <policy id="font-src">
+            <values>
+                <value id="captchala_font_src_0" type="host">*.captcha.la</value>
+                <value id="captchala_font_src_1" type="host">*.captchala.com</value>
+                <value id="captchala_font_src_2" type="host">*.captcha-cdn.net</value>
+            </values>
+        </policy>
+    </policies>
+</csp_whitelist>

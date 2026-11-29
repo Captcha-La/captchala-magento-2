@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * CaptchaLa — Magento 2 / Adobe Commerce CAPTCHA module.
+ *
+ * @copyright Copyright (c) CaptchaLa <supply@captcha.la>
+ * @license   https://opensource.org/licenses/OSL-3.0  Open Software License (OSL 3.0)
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <captchala>
+            <captchala_settings>
+                <enabled>0</enabled>
+                <app_key/>
+                <app_secret/>
+                <product>bind</product>
+                <lang>auto</lang>
+                <protect_login>1</protect_login>
+                <protect_register>1</protect_register>
+                <protect_forgotpassword>1</protect_forgotpassword>
+                <protect_contact>1</protect_contact>
+                <protect_review>1</protect_review>
+                <protect_sendfriend>1</protect_sendfriend>
+                <skip_logged_in>1</skip_logged_in>
+            </captchala_settings>
+        </captchala>
+    </default>
+</config>

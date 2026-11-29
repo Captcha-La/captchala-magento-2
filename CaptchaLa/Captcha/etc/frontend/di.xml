@@ -1,0 +1,62 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * CaptchaLa — Magento 2 / Adobe Commerce CAPTCHA module.
+ *
+ * One ValidateCaptcha virtual type per protected form.
+ *
+ * @copyright Copyright (c) CaptchaLa <supply@captcha.la>
+ * @license   https://opensource.org/licenses/OSL-3.0  Open Software License (OSL 3.0)
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <virtualType name="CaptchaLa\Captcha\Observer\CaptchalaValidateLogin" type="CaptchaLa\Captcha\Observer\ValidateCaptcha">
+        <arguments>
+            <argument name="data" xsi:type="array">
+                <item name="action" xsi:type="string">login</item>
+                <item name="protect_field" xsi:type="string">protect_login</item>
+            </argument>
+        </arguments>
+    </virtualType>
+    <virtualType name="CaptchaLa\Captcha\Observer\CaptchalaValidateRegister" type="CaptchaLa\Captcha\Observer\ValidateCaptcha">
+        <arguments>
+            <argument name="data" xsi:type="array">
+                <item name="action" xsi:type="string">register</item>
+                <item name="protect_field" xsi:type="string">protect_register</item>
+            </argument>
+        </arguments>
+    </virtualType>
+    <virtualType name="CaptchaLa\Captcha\Observer\CaptchalaValidateForgotPassword" type="CaptchaLa\Captcha\Observer\ValidateCaptcha">
+        <arguments>
+            <argument name="data" xsi:type="array">
+                <item name="action" xsi:type="string">lost_password</item>
+                <item name="protect_field" xsi:type="string">protect_forgotpassword</item>
+            </argument>
+        </arguments>
+    </virtualType>
+    <virtualType name="CaptchaLa\Captcha\Observer\CaptchalaValidateContact" type="CaptchaLa\Captcha\Observer\ValidateCaptcha">
+        <arguments>
+            <argument name="data" xsi:type="array">
+                <item name="action" xsi:type="string">contact_form</item>
+                <item name="protect_field" xsi:type="string">protect_contact</item>
+            </argument>
+        </arguments>
+    </virtualType>
+    <virtualType name="CaptchaLa\Captcha\Observer\CaptchalaValidateReview" type="CaptchaLa\Captcha\Observer\ValidateCaptcha">
+        <arguments>
+            <argument name="data" xsi:type="array">
+                <item name="action" xsi:type="string">comment</item>
+                <item name="protect_field" xsi:type="string">protect_review</item>
+            </argument>
+        </arguments>
+    </virtualType>
+    <virtualType name="CaptchaLa\Captcha\Observer\CaptchalaValidateSendFriend" type="CaptchaLa\Captcha\Observer\ValidateCaptcha">
+        <arguments>
+            <argument name="data" xsi:type="array">
+                <item name="action" xsi:type="string">generic_form</item>
+                <item name="protect_field" xsi:type="string">protect_sendfriend</item>
+            </argument>
+        </arguments>
+    </virtualType>
+</config>

@@ -1,0 +1,33 @@
+{
+    "name": "captchala/module-captcha",
+    "description": "CaptchaLa CAPTCHA for Magento Open Source / Adobe Commerce 2.4: protects customer login, registration, forgot password, contact, product review and send-to-friend forms.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "OSL-3.0",
+    "homepage": "https://captcha.la/",
+    "support": {
+        "email": "supply@captcha.la"
+    },
+    "authors": [
+        {
+            "name": "CaptchaLa",
+            "email": "supply@captcha.la",
+            "homepage": "https://captcha.la/"
+        }
+    ],
+    "require": {
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
+        "magento/framework": "^103.0",
+        "magento/module-customer": "*",
+        "magento/module-store": "*",
+        "captchala/captchala-php": "^1.2.8"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "CaptchaLa\\Captcha\\": ""
+        }
+    }
+}

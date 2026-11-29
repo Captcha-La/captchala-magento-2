@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * CaptchaLa — Magento 2 / Adobe Commerce CAPTCHA module.
+ *
+ * @copyright Copyright (c) CaptchaLa <supply@captcha.la>
+ * @license   https://opensource.org/licenses/OSL-3.0  Open Software License (OSL 3.0)
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <router id="standard">
+        <route id="captchala" frontName="captchala">
+            <module name="CaptchaLa_Captcha"/>
+        </route>
+    </router>
+</config>

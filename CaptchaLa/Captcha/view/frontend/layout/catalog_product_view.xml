@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * CaptchaLa — Magento 2 / Adobe Commerce CAPTCHA module.
+ *
+ * Inserts the CaptchaLa widget into the product-page review form. The
+ * review form lives on the product view route in 2.4+ (the dedicated
+ * `review_product_listajax` was removed); we attach to the product.info
+ * container so the widget renders alongside the review form block.
+ *
+ * @copyright Copyright (c) CaptchaLa <supply@captcha.la>
+ * @license   https://opensource.org/licenses/OSL-3.0  Open Software License (OSL 3.0)
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceContainer name="product.review.form.fields.before">
+            <block class="CaptchaLa\Captcha\Block\Captcha"
+                   name="captchala.widget.review"
+                   template="CaptchaLa_Captcha::captchala.phtml"
+                   after="-">
+                <arguments>
+                    <argument name="action" xsi:type="string">comment</argument>
+                    <argument name="protect_field" xsi:type="string">protect_review</argument>
+                </arguments>
+            </block>
+        </referenceContainer>
+    </body>
+</page>

@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * CaptchaLa — Magento 2 / Adobe Commerce CAPTCHA module.
+ *
+ * Frontend observer wiring. Each `controller_action_predispatch_*` event
+ * fires before the matching POST controller dispatches; the shared
+ * ValidateCaptcha observer reads the request, validates the token via
+ * the SDK, and short-circuits the controller on failure.
+ *
+ * Each observer is a virtual type of ValidateCaptcha (etc/frontend/di.xml)
+ * carrying the form's action and config switch.
+ *
+ * @copyright Copyright (c) CaptchaLa <supply@captcha.la>
+ * @license   https://opensource.org/licenses/OSL-3.0  Open Software License (OSL 3.0)
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Event/etc/events.xsd">
+
+    <!-- =============== VALIDATION (POST handlers) =============== -->
+
+    <event name="controller_action_predispatch_customer_account_loginPost">
+        <observer name="captchala_validate_login" instance="CaptchaLa\Captcha\Observer\CaptchalaValidateLogin"/>
+    </event>
+
+    <event name="controller_action_predispatch_customer_account_createpost">
+        <observer name="captchala_validate_register" instance="CaptchaLa\Captcha\Observer\CaptchalaValidateRegister"/>
+    </event>
+
+    <event name="controller_action_predispatch_customer_account_forgotpasswordpost">
+        <observer name="captchala_validate_forgotpassword" instance="CaptchaLa\Captcha\Observer\CaptchalaValidateForgotPassword"/>
+    </event>
+
+    <event name="controller_action_predispatch_contact_index_post">
+        <observer name="captchala_validate_contact" instance="CaptchaLa\Captcha\Observer\CaptchalaValidateContact"/>
+    </event>
+
+    <event name="controller_action_predispatch_review_product_post">
+        <observer name="captchala_validate_review" instance="CaptchaLa\Captcha\Observer\CaptchalaValidateReview"/>
+    </event>
+
+    <event name="controller_action_predispatch_sendfriend_product_sendmail">
+        <observer name="captchala_validate_sendfriend" instance="CaptchaLa\Captcha\Observer\CaptchalaValidateSendFriend"/>
+    </event>
+
+</config>
